@@ -774,14 +774,14 @@ export const guides: Article[] = [
   {
     slug: "free-spreadsheet-apps-for-mac",
     meta: {
-      title: "Tableurs gratuits pour Mac : comparatif 2026 | Foglio",
+      title: "Tableur gratuit pour Mac : 6 apps comparées (2026) | Foglio",
       description:
-        "Les tableurs gratuits pour Mac à connaître en 2026 : Numbers, LibreOffice, Google Sheets, Excel pour le web, ONLYOFFICE et Foglio. À qui s'adresse chacun.",
+        "Quel tableur gratuit pour Mac choisir ? Numbers, LibreOffice, Google Sheets, Excel en ligne, ONLYOFFICE ou Foglio : hors ligne, xlsx, compte, vie privée.",
     },
     h1: "Tableurs gratuits pour Mac : un tour d'horizon honnête",
     intro: [
       "Pas besoin de payer pour avoir un tableur sur Mac. Il existe plusieurs options vraiment gratuites, chacune douée pour quelque chose de différent. Ce tour d'horizon est écrit par le projet Foglio, alors prenez notre enthousiasme pour Foglio avec un peu de recul ; nous avons essayé d'être justes sur les points où les autres font mieux.",
-      "Ici, « gratuit » signifie que vous pouvez créer, modifier et enregistrer des feuilles de calcul sans payer, et sans période d'essai.",
+      "Ici, « gratuit » signifie que vous pouvez créer, modifier et enregistrer des feuilles de calcul sans payer, et sans période d'essai. Après la présentation des six apps, vous trouverez de quoi trancher : ce qui est déjà installé sur votre Mac, la différence entre un tableur hors ligne et un tableur en ligne, la façon dont chacun enregistre les fichiers Excel, et un test rapide à faire avec vos propres fichiers.",
     ],
     sections: [
       {
@@ -833,6 +833,66 @@ export const guides: Article[] = [
         ],
       },
       {
+        heading: "Avant de télécharger : quel tableur avez-vous déjà sur votre Mac ?",
+        body: [
+          "Commencez par regarder ce qui est installé. Numbers, le tableur d'Apple, est livré avec la plupart des Mac : tapez « Numbers » dans Spotlight (⌘ Espace) ou ouvrez le dossier Applications. S'il n'y est pas, il est gratuit sur le Mac App Store. Excel, lui, n'est jamais fourni avec le Mac.",
+          "Vérifiez ensuite votre version de macOS, dans le menu Pomme ▸ **À propos de ce Mac**. C'est elle qui décide de ce que vous pouvez installer : la version actuelle de Numbers exige macOS 26, Foglio macOS 14 ou ultérieur, LibreOffice macOS 11 ou ultérieur. Google Sheets et Excel pour le web ne dépendent que du navigateur, ce qui en fait une solution de dépannage pratique sur un MacBook plus ancien.",
+        ],
+      },
+      {
+        heading: "Tableur hors ligne ou tableur en ligne : ce qui change",
+        body: [
+          "Ces six tableurs pour Mac étant tous gratuits, la vraie ligne de partage n'est pas le prix, mais l'endroit où ils fonctionnent et où vivent vos fichiers.",
+        ],
+        bullets: [
+          "**Sans connexion :** Numbers, LibreOffice Calc, ONLYOFFICE et Foglio sont des apps installées sur le Mac. Elles fonctionnent dans le train ou en avion, et vos fichiers restent sur votre disque (ou dans iCloud, si vous l'utilisez avec Numbers).",
+          "**Dans le navigateur :** Google Sheets et Excel pour le web n'installent rien et vous suivent sur n'importe quel ordinateur, mais demandent une connexion, et vos fichiers sont stockés sur les serveurs de Google ou dans OneDrive.",
+          "**Compte :** LibreOffice, ONLYOFFICE et Foglio n'en demandent aucun. Pour Numbers, un compte Apple ne sert qu'à le télécharger sur le Mac App Store s'il n'est pas déjà installé. Google Sheets exige un compte Google, Excel pour le web un compte Microsoft.",
+          "**Confidentialité :** pour des fiches de paie, des données de santé ou un fichier clients, préférez une app de bureau à un service en ligne. Foglio, de son côté, n'établit aucune connexion réseau.",
+        ],
+      },
+      {
+        heading: "Garder vos fichiers au format Excel (.xlsx)",
+        body: [
+          "Si vous échangez des tableaux avec des utilisateurs d'Excel, regardez surtout comment chaque app enregistre : un fichier renvoyé dans le mauvais format est la déconvenue la plus fréquente.",
+        ],
+        bullets: [
+          "**Foglio et ONLYOFFICE** utilisent le `.xlsx` comme format natif : ⌘S suffit.",
+          "**LibreOffice Calc** ouvre le `.xlsx` et peut l'enregistrer tel quel. À l'enregistrement, il vous demande quel format conserver : choisissez le format Excel plutôt que le format ODF.",
+          "**Numbers** convertit le classeur en document Numbers. Pour renvoyer un `.xlsx`, passez par **Fichier ▸ Exporter vers ▸ Excel** ; un simple ⌘S produit un fichier `.numbers`.",
+          "**Google Sheets** : une fois terminé, choisissez **Fichier ▸ Télécharger ▸ Microsoft Excel (.xlsx)**.",
+          "**Excel pour le web** garde le fichier au format `.xlsx` dans OneDrive ; téléchargez-en une copie si vous devez l'envoyer en pièce jointe.",
+        ],
+        sub: [
+          {
+            heading: "Juste lire un fichier Excel reçu par e-mail",
+            body: [
+              "Pour seulement consulter une pièce jointe, inutile d'installer quoi que ce soit : enregistrez-la, sélectionnez-la dans le Finder et appuyez sur la barre d'espace. Coup d'œil affiche les feuilles sans ouvrir d'app. Le guide [ouvrir un fichier xlsx sur Mac sans Excel](/guides/open-xlsx-on-mac-without-excel/) détaille ensuite chaque façon de le modifier, étape par étape.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Testez un tableur gratuit avec un vrai fichier",
+        body: [
+          "La compatibilité dépend bien plus du contenu de vos classeurs que de l'app elle-même. Avant d'adopter un tableur, prenez cinq minutes pour ce test :",
+        ],
+        bullets: [
+          "Faites une copie d'un classeur que vous utilisez vraiment, de préférence le plus chargé.",
+          "Ouvrez la copie et vérifiez les formules, les dates, les graphiques et la mise en forme conditionnelle.",
+          "Modifiez quelques valeurs et assurez-vous que les totaux se recalculent comme prévu.",
+          "Enregistrez en `.xlsx` et rouvrez le fichier, ou mieux, envoyez-le à un collègue qui utilise Excel, puis comparez avec l'original.",
+        ],
+        sub: [
+          {
+            heading: "Si vous cherchez surtout à remplacer Excel",
+            body: [
+              "Si votre question est moins « quel tableur gratuit ? » que « comment me passer d'Excel ? », la page [alternative gratuite à Excel pour Mac](/alternatives/excel-for-mac/) détaille ce que [Foglio](/) fait et ne fait pas par rapport à Excel : formules, macros, tableaux croisés dynamiques, prix.",
+            ],
+          },
+        ],
+      },
+      {
         heading: "Tableurs gratuits pour Mac : lequel pour quel usage",
         bullets: [
           "**Des pièces jointes Excel à modifier et renvoyer :** Foglio, LibreOffice ou Excel pour le web.",
@@ -846,6 +906,14 @@ export const guides: Article[] = [
       },
     ],
     faq: [
+      {
+        q: "Quel tableur est installé d'office sur Mac ?",
+        a: "Numbers, le tableur gratuit d'Apple, est livré avec la plupart des Mac et se télécharge gratuitement sur le Mac App Store. Il ouvre les fichiers Excel en les convertissant en document Numbers ; pour renvoyer un `.xlsx`, utilisez Fichier ▸ Exporter vers ▸ Excel. Excel n'est pas fourni avec le Mac.",
+      },
+      {
+        q: "Peut-on utiliser un tableur gratuit sur Mac sans Internet ni compte ?",
+        a: "Oui. LibreOffice Calc, ONLYOFFICE et Foglio fonctionnent hors ligne et sans aucun compte. Numbers fonctionne aussi hors ligne ; un compte Apple ne sert qu'à le télécharger s'il n'est pas déjà installé. Google Sheets et Excel pour le web demandent un compte et, en dehors du mode hors ligne limité de Google Sheets, une connexion Internet.",
+      },
       {
         q: "Existe-t-il un Excel entièrement gratuit pour Mac ?",
         a: "Excel pour le web est gratuit avec un compte Microsoft ; Excel pour Mac, la version de bureau, exige un abonnement ou une licence pour modifier. Parmi les apps de bureau gratuites qui ouvrent et enregistrent les fichiers Excel, il y a Foglio, LibreOffice Calc et ONLYOFFICE.",
@@ -863,7 +931,7 @@ export const guides: Article[] = [
         a: "Foglio (MIT / Apache-2.0), LibreOffice (MPL-2.0) et ONLYOFFICE Desktop Editors (AGPL-3.0) peuvent être utilisés au travail sans frais. Numbers est gratuit pour tous. Google et Microsoft proposent des offres professionnelles payantes avec des fonctions supplémentaires.",
       },
     ],
-    updated: UPDATED,
+    updated: "2026-12-02",
     cardTitle: "Tableurs gratuits pour Mac",
     cardText: "Numbers, LibreOffice, Google Sheets, Excel pour le web, ONLYOFFICE et Foglio : à qui s'adresse chacun.",
   },
