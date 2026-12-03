@@ -8,7 +8,9 @@ import { languageAlternates } from "@/lib/metadata";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  // lastmod: the article's own `updated` date in each language, the release date for the other pages.
+  // lastmod: the article's own `updated` date in each language, the release date for the other pages,
+  // but never before site.originChanged (every page's canonical/hreflang/JSON-LD URLs changed that day).
+  const atLeastOriginChange = (date: string) => (date > site.originChanged ? date : site.originChanged);
   const fixed = (updated: string) => () => updated;
   const article = (list: Record<Locale, Article[]>, slug: string) => (l: Locale) =>
     list[l].find((a) => a.slug === slug)?.updated ?? site.released;
@@ -27,7 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return pages.flatMap((p) =>
     locales.map((locale) => ({
       url: absolute(locale, p.path),
-      lastModified: p.updated(locale),
+      lastModified: atLeastOriginChange(p.updated(locale)),
       changeFrequency: "monthly" as const,
       priority: locale === "en" ? p.priority : Math.round(p.priority * 90) / 100,
       alternates: { languages: languageAlternates(p.path, true) },

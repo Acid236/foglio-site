@@ -13,6 +13,11 @@ export const site = {
   org: "https://github.com/GetFoglio",
   version: "1.0.3",
   released: "2026-11-09",
+  /**
+   * Day the canonical origin moved from the apex to www (commit b08cb2f): canonical, hreflang,
+   * og:url and JSON-LD URLs changed on every page. Used only as the minimum sitemap lastmod.
+   */
+  originChanged: "2026-11-25",
   minMacOS: "14",
   license: "MIT / Apache-2.0",
 } as const;
