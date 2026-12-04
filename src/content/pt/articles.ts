@@ -129,7 +129,7 @@ export const alternatives: Article[] = [
     h1: "Uma alternativa ao Numbers que trabalha com arquivos do Excel do jeito que eles são",
     intro: [
       "O Apple Numbers é um bom app. É grátis, tem um design lindo e sincroniza com o iPhone e o iPad. Mas ele é construído em torno da sua própria ideia de planilha: uma tela livre com tabelas posicionadas sobre ela, salva como `.numbers`. Quando alguém manda um arquivo do Excel, o Numbers importa, converte, e você precisa lembrar de exportar de volta para Excel antes de reenviar.",
-      "O Foglio faz o contrário. É um app grátis e de código aberto para Mac que trabalha diretamente com arquivos `.xlsx`, com a grade do Excel, os nomes de função do Excel e os atalhos do Excel para Mac. Se as suas planilhas vêm de usuários do Excel e voltam para eles, essa diferença pesa todo dia.",
+      "O Foglio faz o contrário. É uma [alternativa gratuita ao Excel](/alternatives/excel-for-mac/) para Mac, de código aberto, que trabalha diretamente com arquivos `.xlsx`, com a grade do Excel, os nomes de função do Excel e os atalhos do Excel para Mac. Se as suas planilhas vêm de usuários do Excel e voltam para eles, essa diferença pesa todo dia.",
     ],
     sections: [
       {
@@ -397,7 +397,7 @@ export const guides: Article[] = [
     },
     h1: "Como abrir arquivo xlsx no Mac sem Excel",
     intro: [
-      "Alguém mandou uma planilha por e-mail, você clica duas vezes e o Mac abre o Numbers, pergunta qual app usar ou avisa que você precisa de uma assinatura do Microsoft 365. Você não precisa comprar o Excel para ler ou editar um arquivo `.xlsx`. Estas são as opções grátis, da mais rápida à mais completa, com os prós e contras de cada uma.",
+      "Alguém mandou uma planilha por e-mail, você clica duas vezes e o Mac abre o Numbers, pergunta qual app usar ou avisa que você precisa de uma assinatura do Microsoft 365. Você não precisa comprar o Excel para ler ou editar um arquivo `.xlsx`: uma [alternativa gratuita ao Excel](/alternatives/excel-for-mac/) resolve. Estas são as opções grátis, da mais rápida à mais completa, com os prós e contras de cada uma.",
     ],
     sections: [
       {

@@ -460,7 +460,7 @@ export const guides: Article[] = [
     },
     h1: "So öffnest du eine xlsx-Datei auf dem Mac ohne Excel",
     intro: [
-      "Jemand hat dir eine Tabelle gemailt, du doppelklickst darauf, und dein Mac öffnet Numbers, fragt nach einer App oder meldet, dass du ein Microsoft-365-Abo brauchst. Um eine `.xlsx`-Datei zu lesen oder zu bearbeiten, musst du Excel nicht kaufen. Hier sind die kostenlosen Möglichkeiten, von der schnellsten bis zur leistungsfähigsten, jeweils mit ihren Vor- und Nachteilen.",
+      "Jemand hat dir eine Tabelle gemailt, du doppelklickst darauf, und dein Mac öffnet Numbers, fragt nach einer App oder meldet, dass du ein Microsoft-365-Abo brauchst. Um eine `.xlsx`-Datei zu lesen oder zu bearbeiten, musst du Excel nicht kaufen – eine [kostenlose Excel-Alternative für Mac](/alternatives/excel-for-mac/) reicht. Hier sind die kostenlosen Möglichkeiten, von der schnellsten bis zur leistungsfähigsten, jeweils mit ihren Vor- und Nachteilen.",
     ],
     sections: [
       {

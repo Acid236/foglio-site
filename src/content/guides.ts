@@ -79,7 +79,7 @@ const en: Article[] = [
     },
     h1: "How to open xlsx files on a Mac without Excel",
     intro: [
-      "Someone emailed you a spreadsheet, you double-click it, and your Mac either opens Numbers, asks which app to use, or tells you that you need a Microsoft 365 subscription. You do not need to buy Excel to read or edit an `.xlsx` file. Here are the free options, from quickest to most capable, with the trade-offs of each.",
+      "Someone emailed you a spreadsheet, you double-click it, and your Mac either opens Numbers, asks which app to use, or tells you that you need a Microsoft 365 subscription. You do not need to buy Excel to read or edit an `.xlsx` file: a [free Excel alternative for Mac](/alternatives/excel-for-mac/) does the job. Here are the free options, from quickest to most capable, with the trade-offs of each.",
     ],
     sections: [
       {

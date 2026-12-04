@@ -126,7 +126,7 @@ const en: Article[] = [
     h1: "A Numbers alternative that works with Excel files as they are",
     intro: [
       "Apple Numbers is a good app. It is free, it is beautifully designed and it syncs with your iPhone and iPad. But it is built around its own idea of a spreadsheet: a free-form canvas with tables placed on it, saved as `.numbers`. When someone sends you an Excel file, Numbers imports it, converts it, and you have to remember to export it back to Excel before sending it on.",
-      "Foglio takes the opposite approach. It is a free, open-source Mac app that works on `.xlsx` files directly, with Excel's grid, Excel's function names and Excel for Mac's shortcuts. If your spreadsheets come from, and go back to, Excel users, that difference matters every day.",
+      "Foglio takes the opposite approach. It is an open-source [free Excel alternative for Mac](/alternatives/excel-for-mac/) that works on `.xlsx` files directly, with Excel's grid, Excel's function names and Excel for Mac's shortcuts. If your spreadsheets come from, and go back to, Excel users, that difference matters every day.",
     ],
     sections: [
       {
